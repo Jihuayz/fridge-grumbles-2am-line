@@ -1,0 +1,1 @@
+{"description":"One line from a refrigerator at 2 AM: somehow it is the one with insomnia.","engines":{"node":">=22"},"license":"MIT","name":"fridge-grumbles-2am-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
